@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API = axios.create({ baseURL: 'http://localhost:5000' });
+const API = axios.create({ baseURL: 'https://patient-app-9tnj.onrender.com/patients' });
 
 export const getPatients = () => API.get('/patients');
 export const addPatient = (data) => API.post('/patients', data);
